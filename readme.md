@@ -12,6 +12,8 @@ This repository is deliberately educational. Instead of only showing the final m
 
 ## Table of Contents
 
+- [Project Summary](#Project-Summary)
+- [Main Results](#Main-Results)
 - [Overview](#overview)
 - [Dataset](#dataset)
 - [Requirements](#requirements)
@@ -21,6 +23,45 @@ This repository is deliberately educational. Instead of only showing the final m
 - [Visualizations](#visualizations)
 - [Interpreting the SVM Coefficients](#interpreting-the-svm-coefficients)
 - [Notes and Caveats](#notes-and-caveats)
+
+---
+
+## Project Summary
+
+This project predicts whether a patient has gallstones or not based on 38 numerical input features. The target variable is binary:
+
+- `0` = No Gallstone
+- `1` = Gallstone
+
+The dataset contains **319 patient records** and **39 columns**:
+
+- 38 columns are input features used as `X`
+- 1 column is the target variable used as `y`
+
+The workflow uses a **Linear SVM** because it is suitable for numerical binary classification and still remains interpretable through its learned coefficients. Since SVMs are sensitive to feature scale, the model is trained inside a pipeline with `StandardScaler`.
+
+---
+
+## Main Results
+
+| Item | Value |
+|---|---:|
+| Dataset shape | 319 rows × 39 columns |
+| Number of features in `X` | 38 |
+| Target column `y` | `Gallstone Status` |
+| Train size | 255 samples |
+| Test size | 64 samples |
+| Best model | Linear SVM |
+| Best `C` | 10 |
+| Best `class_weight` | None |
+| Best CV F1 | 0.7392 |
+| Test Accuracy | 0.8281 |
+| Test Precision | 0.8182 |
+| Test Recall | 0.8438 |
+| Test F1 | 0.8308 |
+| Test ROC AUC | 0.8828 |
+
+The model correctly classifies about **82.8%** of the unseen test samples and reaches a **ROC AUC of 0.8828**, showing good separation between the two classes on the held-out test set.
 
 ---
 
