@@ -202,19 +202,19 @@ Each figure below is linked by its file name. The links are placeholders — rep
 
 This bar chart counts how many patients belong to each class. Use it to check for class imbalance before training: here the two bars are nearly equal (161 vs 158), so the dataset is balanced and accuracy is a trustworthy metric.
 
-[01_target_distribution.png](https://github.com/user-attachments/assets/a613ae91-05aa-45f4-bf43-32e31d5614db)
+[target_distribution.png](https://github.com/user-attachments/assets/a613ae91-05aa-45f4-bf43-32e31d5614db)
 
 ### 2. Correlation of each feature with the target
 
 Each horizontal bar is one feature, and its length is the Pearson correlation with `Gallstone Status`. Red bars (positive correlation) increase the likelihood of gallstones, teal bars (negative correlation) decrease it. This chart is a quick first look at which features the model will find most useful.
 
-[02_target_correlation.png](https://github.com/user-attachments/assets/91a8d657-284f-47f9-afb9-af8ab45043da)
+[target_correlation.png](https://github.com/user-attachments/assets/91a8d657-284f-47f9-afb9-af8ab45043da)
 
 ### 3. Full correlation matrix
 
 The heatmap shows the correlation between every pair of variables: red means positive correlation, blue means negative, and the intensity shows the strength. Bright off-diagonal blocks reveal redundant features (two features that measure almost the same thing), which is useful to know even though a linear SVM can tolerate some redundancy.
 
-[03_correlation_matrix.png](https://github.com/user-attachments/assets/32ffa9d7-7b56-439e-9d8b-fa3a55e8d83d)
+[correlation_matrix.png](https://github.com/user-attachments/assets/32ffa9d7-7b56-439e-9d8b-fa3a55e8d83d)
 
 ### 4. Confusion matrix and ROC curve (test set)
 
@@ -226,7 +226,7 @@ The left panel is the confusion matrix: rows are the true classes, columns are t
 
 This bar chart shows the 15 largest-magnitude weights learned by the linear SVM. The sign tells the direction (positive pushes the prediction toward "Gallstone", negative toward "No Gallstone") and the length tells the strength. Because the features were standardized before training, the coefficients are directly comparable with each other.
 
-[05_top_svm_coefficients.png](https://github.com/user-attachments/assets/66c057ad-0be5-4df3-bb70-5fe818d71620)
+[top_svm_coefficients.png](https://github.com/user-attachments/assets/66c057ad-0be5-4df3-bb70-5fe818d71620)
 
 ---
 
