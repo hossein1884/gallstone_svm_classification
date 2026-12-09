@@ -247,8 +247,6 @@ A linear SVM learns one weight per feature. The **sign** tells the direction of 
 
 Remember that these are **associations learned from the data**, not proof of cause and effect — for example, the "Gender" coefficient reflects how gender was encoded and correlated with other features, so it should be interpreted with care.
 
-The full ranked list is in `readme_assets/feature_coefficients.csv`.
-
 ---
 
 ## Notes and Caveats
